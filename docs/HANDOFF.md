@@ -13,3 +13,7 @@
   1. 建立公開倉 `peterkuo/go-9x9-brilliant` 並推送 `main`
   2. 啟用 GitHub Pages（`https://peterkuo.github.io/go-9x9-brilliant/`）
   3. 投遞 `directory-queue` 登記至 `webApps` 總目錄
+
+## 2026-12-29 多語增量（v002）
+
+補齊黑白回合和評估選項，避免改難度覆寫語言偏好。依 R234 r2 核對 18 語入口、德語與阿語切換及已存偏好，已重建 offline.html。verify、嚴格 lint、smoke 通過。由 v001 升至 v002。僅複驗此變動及直接影響，未重評整款。

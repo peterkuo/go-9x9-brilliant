@@ -169,6 +169,7 @@
 
   // App State
   let langPref = 'auto';
+  let entryLang = null;
   let lang = 'en';
   let aiLevel = 2;
   let defaultKomi = E.DEFAULT_KOMI;
@@ -1706,9 +1707,9 @@
 
   // Language application
   function applyLanguage() {
-    lang = langPref === 'auto'
+    lang = entryLang || (langPref === 'auto'
       ? detectLanguage(navigator.languages, navigator.language)
-      : (messages[langPref] ? langPref : 'en');
+      : (messages[langPref] ? langPref : 'en'));
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     document.title = t('appTitle');
@@ -1741,7 +1742,7 @@
       opt.textContent = name;
       el.language.appendChild(opt);
     }
-    el.language.value = langPref;
+    el.language.value = entryLang || langPref;
 
     el.studySearch.placeholder = t('studySearchPlaceholder');
     el.quickShareBtn.setAttribute('aria-label', t('share'));
@@ -1833,6 +1834,7 @@
   });
 
   el.language.addEventListener('change', () => {
+    entryLang = null;
     langPref = validLangPref(el.language.value) ? el.language.value : 'auto';
     savePrefs();
     applyLanguage();
@@ -2394,6 +2396,7 @@
   // Error escape hatch controls
   el.errorResetBtn.addEventListener('click', () => {
     for (const k of [PREFS_KEY, LANG_KEY, LEVEL_KEY, KOMI_KEY, EVAL_STRENGTH_KEY]) safeRemove(k);
+    entryLang = null;
     langPref = 'auto';
     aiLevel = 2;
     defaultKomi = E.DEFAULT_KOMI;
@@ -2439,8 +2442,7 @@
   const prefs = loadPrefs();
   langPref = prefs.langPref;
   const urlParams = new URLSearchParams(location.search);
-  const urlLang = matchLanguage(urlParams.get('lang'));
-  if (urlLang) langPref = urlLang;
+  entryLang = matchLanguage(urlParams.get('lang'));
 
   aiLevel = prefs.aiLevel;
   defaultKomi = prefs.defaultKomi;

@@ -4,7 +4,7 @@ import { extname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { preparePreview } from './prepare-preview.mjs';
 
-const ALLOW_RE = /^(index\.html|offline\.html|versions\.js|history\/(?:index\.json|v\d{3,}\.html)|LICENSE|download\.js|style\.css|engine\.js|lite-ai\.js|ai\.js|classics\.js|qr\.js|pvp\.js|app\.js|version\.js|locales\.js|site\.js|sitemap\.xml|sw\.js|manifest\.webmanifest|icons\/app-\d+\.png|vendor\/katago\/(?:katago-net\.js|kata1-b6c96\.fp16\.bin|NOTICE\.txt))$/;
+const ALLOW_RE = /^(index\.html|offline\.html|versions\.js|history\/(?:index\.json|v\d{3,}\.html)|LICENSE|download\.js|style\.css|engine\.js|brilliant\.js|lite-ai\.js|ai\.js|classics\.js|qr\.js|pvp\.js|app\.js|version\.js|locales\.js|site\.js|sitemap\.xml|sw\.js|manifest\.webmanifest|icons\/app-\d+\.png|vendor\/katago\/(?:katago-net\.js|kata1-b6c96\.fp16\.bin|NOTICE\.txt))$/;
 
 export function isAllowedPreviewFile(file) {
   return ALLOW_RE.test(file);

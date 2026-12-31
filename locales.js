@@ -220,7 +220,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "View more apps by TaiOne ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne sounds like Taiwan. If these little tools make your day a bit easier, I hope they’ll bring Taiwan a little closer to your heart.",
     "bgThemeLabel": "Page background",
     "bgThemeCustom": "Custom background color",
     "evalBasisNote": "Against Lv.1–5, win rate reflects expected score vs that AI level. Against Lv.6, 2P, or Study it shows objective search evaluation.",
@@ -244,7 +244,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Report issue / suggestion / wish"
   },
   "zh-TW": {
     "autoLang": "自動偵測",
@@ -444,7 +445,7 @@ const messages = {
     "installApple": "用 Safari 開啟後點「分享」→「加入主畫面」，開啟「打開為網頁 App」。",
     "installAndroid": "用 Chrome 開啟後點選單 →「安裝應用程式」或「加到主畫面」。",
     "otherApps": "查看 TaiOne 的其他應用程式 ↗",
-    "author": "由 TaiOne 製作 · MIT 授權",
+    "author": "TaiOne，諧音「臺灣」。希望你喜歡這些小工具，也因此多喜歡臺灣一點。",
     "bgThemeLabel": "頁面與功能區護眼配色",
     "bgThemeCustom": "自訂背景顏色",
     "evalBasisNote": "對 Lv.1–5 時勝率會依對手難度換算預期勝率；對 Lv.6、雙人或打譜則顯示客觀引擎評估。",
@@ -468,7 +469,8 @@ const messages = {
     "sparringAlertLabel": "陪練 !! 提醒與分級提示（預設關閉）",
     "sparringHintExact": "妙手落點：{coord}",
     "studyHintZone": "提示：妙手位於「{zone}」區域。",
-    "brilliantPlayedToast": "!! 漂亮妙手！電腦切換最強防守考驗後續。"
+    "brilliantPlayedToast": "!! 漂亮妙手！電腦切換最強防守考驗後續。",
+    "feedback": "回報問題／建議／敲碗"
   },
   "zh-CN": {
     "autoLang": "自动检测",
@@ -668,7 +670,7 @@ const messages = {
     "installApple": "在 Safari 中点“分享”→“添加到主屏幕”，开启“作为 Web App 打开”。",
     "installAndroid": "在 Chrome 中点菜单 →“安装应用”或“添加到主屏幕”。",
     "otherApps": "查看 TaiOne 的其他应用 ↗",
-    "author": "由 TaiOne 制作 · MIT 许可",
+    "author": "TaiOne，谐音“台湾”。希望你喜欢这些小工具，也因此多喜欢台湾一点。",
     "bgThemeLabel": "页面与功能区护眼配色",
     "bgThemeCustom": "自定义背景颜色",
     "evalBasisNote": "对 Lv.1–5 时胜率会依对手难度换算预期胜率；对 Lv.6、双人或打谱则显示客观引擎评估。",
@@ -692,7 +694,8 @@ const messages = {
     "sparringAlertLabel": "陪练 !! 提醒与分级提示（默认关闭）",
     "sparringHintExact": "妙手落点：{coord}",
     "studyHintZone": "提示：妙手位于“{zone}”区域。",
-    "brilliantPlayedToast": "!! 漂亮妙手！电脑切换最强防守考验后续。"
+    "brilliantPlayedToast": "!! 漂亮妙手！电脑切换最强防守考验后续。",
+    "feedback": "反馈问题／建议／许愿"
   },
   "ja": {
     "autoLang": "自動検出",
@@ -892,7 +895,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "TaiOne の他のアプリを見る ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne は「台湾」と響きが似ています。この小さなツールを気に入って、台湾のことも少し好きになってくれたらうれしいです。",
     "bgThemeLabel": "背景とパネル配色",
     "bgThemeCustom": "カスタム背景色",
     "evalBasisNote": "Lv.1–5では相手レベルに応じた予想勝率、Lv.6・対人・棋譜では客観評価を表示します。",
@@ -916,7 +919,8 @@ const messages = {
     "sparringAlertLabel": "スパーリング !! 通知・段階ヒント",
     "sparringHintExact": "妙手ポイント：{coord}",
     "studyHintZone": "ヒント：「{zone}」周辺に注目。",
-    "brilliantPlayedToast": "!! 妙手炸裂！AIが最強応手で検証します。"
+    "brilliantPlayedToast": "!! 妙手炸裂！AIが最強応手で検証します。",
+    "feedback": "不具合報告・ご提案・リクエスト"
   },
   "ko": {
     "autoLang": "자동 감지",
@@ -1116,7 +1120,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "TaiOne의 다른 앱 보기 ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne은 대만의 영어 이름인 Taiwan과 발음이 비슷해요. 이 작은 도구들이 마음에 드셨다면 대만도 조금 더 좋아해 주시면 좋겠어요.",
     "bgThemeLabel": "배경 및 패널 색상",
     "bgThemeCustom": "사용자 지정 배경색",
     "evalBasisNote": "Lv.1–5에서는 상대 수준을 반영한 예상 승률을, Lv.6·2인·연구에서는 객관적 평가를 표시합니다.",
@@ -1140,7 +1144,8 @@ const messages = {
     "sparringAlertLabel": "스파링 !! 알림 및 단계 힌트",
     "sparringHintExact": "묘수 지점: {coord}",
     "studyHintZone": "힌트: {zone} 구역을 살펴보세요.",
-    "brilliantPlayedToast": "!! 멋진 묘수! AI가 최강 응수로 전환합니다."
+    "brilliantPlayedToast": "!! 멋진 묘수! AI가 최강 응수로 전환합니다.",
+    "feedback": "문제 신고 / 제안 / 새 앱 요청"
   },
   "es": {
     "autoLang": "Auto",
@@ -1340,7 +1345,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "Ver más apps de TaiOne ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne suena a Taiwán. Si te gustan estas pequeñas herramientas, espero que también le tomes un poco más de cariño a Taiwán.",
     "bgThemeLabel": "Fondo de página",
     "bgThemeCustom": "Color de fondo personalizado",
     "evalBasisNote": "Contra Nv.1–5 refleja el nivel del rival; en Nv.6, 2J o Estudio muestra evaluación objetiva.",
@@ -1364,7 +1369,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Reportar problema / sugerencia / idea"
   },
   "pt": {
     "autoLang": "Auto",
@@ -1564,7 +1570,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "Ver mais apps de TaiOne ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne soa como Taiwan. Se você gostar destas pequenas ferramentas, espero que goste um pouquinho mais de Taiwan também.",
     "bgThemeLabel": "Fundo da página",
     "bgThemeCustom": "Cor de fundo personalizada",
     "evalBasisNote": "Contra Nv.1–5 reflete o nível do oponente; em Nv.6, 2J ou Estudo exibe avaliação objetiva.",
@@ -1588,7 +1594,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Relatar problema / sugestão / ideia"
   },
   "fr": {
     "autoLang": "Auto",
@@ -1788,7 +1795,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "Voir d’autres applis de TaiOne ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne se prononce presque comme Taïwan. Si ces petits outils vous plaisent, j’espère qu’ils vous feront aimer Taïwan un peu plus.",
     "bgThemeLabel": "Arrière-plan de la page",
     "bgThemeCustom": "Couleur de fond personnalisée",
     "evalBasisNote": "Contre Niv.1–5 reflète la force de l’IA ; contre Niv.6, 2J ou Étude affiche une évaluation objective.",
@@ -1812,7 +1819,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Signaler un bug / suggestion / idée"
   },
   "de": {
     "autoLang": "Auto",
@@ -2012,7 +2020,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "Weitere Apps von TaiOne ansehen ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne klingt wie Taiwan. Wenn dir diese kleinen Helfer gefallen, hoffe ich, dass dir auch Taiwan ein wenig mehr ans Herz wächst.",
     "bgThemeLabel": "Seitenhintergrund",
     "bgThemeCustom": "Eigene Hintergrundfarbe",
     "evalBasisNote": "Gegen St.1–5 spiegelt die Rate die Gegnerstärke; sonst objektive Engine-Bewertung.",
@@ -2036,7 +2044,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Problem melden / Vorschlag / Wunsch"
   },
   "it": {
     "autoLang": "Auto",
@@ -2236,7 +2245,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "Vedi altre app di TaiOne ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne suona come Taiwan. Se questi piccoli strumenti ti piacciono, spero che ti facciano amare un po’ di più anche Taiwan.",
     "bgThemeLabel": "Sfondo pagina",
     "bgThemeCustom": "Colore di sfondo personalizzato",
     "evalBasisNote": "Contro Lv.1–5 riflette la forza avversaria; contro Lv.6, 2G o Studio mostra valutazione oggettiva.",
@@ -2260,7 +2269,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Segnala problema / suggerimento / idea"
   },
   "ru": {
     "autoLang": "Авто",
@@ -2460,7 +2470,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "Другие приложения TaiOne ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne созвучно слову «Тайвань». Надеюсь, если вам понравятся эти маленькие инструменты, Тайвань тоже станет вам чуточку ближе.",
     "bgThemeLabel": "Фон страницы",
     "bgThemeCustom": "Свой цвет фона",
     "evalBasisNote": "Против Ур.1–5 учитывает силу соперника; иначе объективный расчёт движка.",
@@ -2484,7 +2494,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Сообщить о проблеме / идея / пожелание"
   },
   "tr": {
     "autoLang": "Otomatik",
@@ -2684,7 +2695,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "TaiOne uygulamalarını gör ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne, Tayvan gibi okunuyor. Umarım bu küçük araçları beğenir ve Tayvan’ı da biraz daha seversiniz.",
     "bgThemeLabel": "Sayfa arka planı",
     "bgThemeCustom": "Özel arka plan rengi",
     "evalBasisNote": "Sv.1–5’e karşı rakip gücünü yansıtır; Sv.6, 2K veya Çalışma’da nesnel değerlendirmedir.",
@@ -2708,7 +2719,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Sorun bildir / öneri / yeni uygulama isteği"
   },
   "ar": {
     "autoLang": "تلقائي",
@@ -2908,7 +2920,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "عرض تطبيقات TaiOne الأخرى ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "يُشبه نطق TaiOne اسم تايوان. إذا أعجبتك هذه الأدوات الصغيرة، فأتمنى أن تحبّ تايوان أكثر قليلًا أيضًا.",
     "bgThemeLabel": "خلفية الصفحة",
     "bgThemeCustom": "لون خلفية مخصص",
     "evalBasisNote": "ضد المستوى 1–5 تعكس النسبة قوة الخصم؛ وفي المستوى 6 أو اللعب الثنائي أو الدراسة تكون موضوعية.",
@@ -2932,7 +2944,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "الإبلاغ عن مشكلة / اقتراح / أمنية"
   },
   "hi": {
     "autoLang": "स्वतः",
@@ -3132,7 +3145,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "TaiOne के अन्य ऐप देखें ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne सुनने में ताइवान जैसा लगता है। उम्मीद है कि अगर आपको ये छोटे-छोटे टूल पसंद आएँ, तो ताइवान भी थोड़ा और प्यारा लगेगा।",
     "bgThemeLabel": "पृष्ठभूमि रंग",
     "bgThemeCustom": "कस्टम पृष्ठभूमि रंग",
     "evalBasisNote": "Lv.1–5 में प्रतिद्वंद्वी स्तर के अनुसार जीत की संभावना; Lv.6, 2P या अभ्यास में निष्पक्ष मूल्यांकन।",
@@ -3156,7 +3169,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "समस्या रिपोर्ट / सुझाव / नए ऐप का अनुरोध"
   },
   "bn": {
     "autoLang": "স্বয়ংক্রিয়",
@@ -3356,7 +3370,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "TaiOne-এর আরও অ্যাপ দেখুন ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne নামটি শুনতে তাইওয়ানের মতো। আশা করি এই ছোট ছোট টুলগুলো আপনার ভালো লাগলে তাইওয়ানকেও আরেকটু বেশি ভালো লাগবে।",
     "bgThemeLabel": "পৃষ্ঠার পটভূমি",
     "bgThemeCustom": "কাস্টম পটভূমির রঙ",
     "evalBasisNote": "Lv.1–5-এ প্রতিপক্ষের শক্তি ধরা হয়; Lv.6, 2P বা স্টাডিতে নিরপেক্ষ মূল্যায়ন।",
@@ -3380,7 +3394,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "সমস্যা জানান / পরামর্শ / নতুন অ্যাপের অনুরোধ"
   },
   "id": {
     "autoLang": "Otomatis",
@@ -3580,7 +3595,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "Lihat aplikasi TaiOne lainnya ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne terdengar seperti Taiwan. Jika Anda menyukai alat-alat kecil ini, semoga Anda juga makin menyukai Taiwan.",
     "bgThemeLabel": "Latar halaman",
     "bgThemeCustom": "Warna latar kustom",
     "evalBasisNote": "Melawan Lv.1–5 mencerminkan kekuatan lawan; pada Lv.6, 2P, atau Studi menampilkan evaluasi objektif.",
@@ -3604,7 +3619,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Laporkan masalah / saran / ide aplikasi"
   },
   "vi": {
     "autoLang": "Tự động",
@@ -3804,7 +3820,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "Xem thêm ứng dụng của TaiOne ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne nghe gần giống Taiwan, tên tiếng Anh của Đài Loan. Nếu bạn thích những công cụ nhỏ này, hy vọng bạn cũng sẽ yêu Đài Loan thêm một chút.",
     "bgThemeLabel": "Màu nền trang",
     "bgThemeCustom": "Màu nền tùy chỉnh",
     "evalBasisNote": "Đấu Lv.1–5 phản ánh sức đối thủ; đấu Lv.6, 2 người hoặc Học là đánh giá khách quan.",
@@ -3828,7 +3844,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Báo lỗi / góp ý / đề xuất ứng dụng"
   },
   "th": {
     "autoLang": "อัตโนมัติ",
@@ -4028,7 +4045,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen with \"Open as Web App\" enabled.",
     "installAndroid": "In Chrome, tap Menu → Install app / Add to Home Screen.",
     "otherApps": "ดูแอปอื่นของ TaiOne ↗",
-    "author": "Made by TaiOne · MIT License",
+    "author": "TaiOne ออกเสียงคล้ายกับคำว่าไต้หวัน ถ้าคุณชอบเครื่องมือเล็ก ๆ เหล่านี้ ก็หวังว่าคุณจะชอบไต้หวันมากขึ้นอีกนิดด้วย",
     "bgThemeLabel": "สีพื้นหลังหน้า",
     "bgThemeCustom": "สีพื้นหลังกำหนดเอง",
     "evalBasisNote": "เมื่อเจอ Lv.1–5 จะสะท้อนระดับคู่แข่ง ส่วน Lv.6, 2 คน หรือศึกษาจะเป็นการประเมินแบบเป็นกลาง",
@@ -4052,7 +4069,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintExact": "Brilliant point: {coord}",
     "studyHintZone": "Hint: look in the {zone} area.",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "แจ้งปัญหา / ข้อเสนอแนะ / ขอแอปใหม่"
   }
 };
 
